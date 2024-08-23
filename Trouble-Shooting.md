@@ -1,5 +1,3 @@
-# **Trouble Shooting**
-
 ### - 티켓 상세정보 처음 접근 시 데이터 불러오기 이슈
 
 <img src="https://github.com/user-attachments/assets/379a9577-c1f4-4fc7-b8db-44f3cbd1cba8" alt="" width="200" style="height:auto;"> 티켓 상세정보 처음 접근 시
