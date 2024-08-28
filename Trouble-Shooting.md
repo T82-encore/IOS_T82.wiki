@@ -127,7 +127,7 @@
 
 ### - environmentObject 부모 뷰 주입 관련 이슈
 
-- `Thread 1: Fatal error: No ObservableObject of type PaymentViewModel found. A View.environmentObject(_:) for PaymentViewModel may be missing as an ancestor of this view.` 에러 발생
+- 에러 메시지 → `Thread 1: Fatal error: No ObservableObject of type PaymentViewModel found. A View.environmentObject(_:) for PaymentViewModel may be missing as an ancestor of this view.`
 - 자식 뷰(NavigationView로 연결된 뷰 포함)에 environmentObject 선언시 부모 뷰에 자식 뷰 컴포넌트 끝에 `.environmentObject()`를 추가해야 한다.
 
 ### - FCM 어플을 재실행 할 때 FCM 토큰이 안바뀌는 이슈
