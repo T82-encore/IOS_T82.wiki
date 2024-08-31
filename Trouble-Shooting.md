@@ -1,8 +1,8 @@
 ### - 티켓 상세정보 처음 접근 시 데이터 불러오기 이슈
 
-<img src="https://github.com/user-attachments/assets/379a9577-c1f4-4fc7-b8db-44f3cbd1cba8" alt="" width="200" style="height:auto;"> 티켓 상세정보 처음 접근 시
+<img src="https://github.com/user-attachments/assets/379a9577-c1f4-4fc7-b8db-44f3cbd1cba8" alt="" width="200" style="height:auto;"> 티켓 상세정보 처음 접근 시 -> 아무 정보가 불러와지지 않는다
 
-<img src="https://github.com/user-attachments/assets/fc0b31e2-526e-496a-8c96-b84bb85bea6e" alt="" width="200" style="height:auto;"> 티켓창 닫고 다른 티켓 터치
+<img src="https://github.com/user-attachments/assets/fc0b31e2-526e-496a-8c96-b84bb85bea6e" alt="" width="200" style="height:auto;"> 티켓창 닫고 다른 티켓 터치 -> 정상적인 티켓 정보가 보인다
 
 
 - 1차 고민: @State 문제인가? → 문제의 원인이 맞았다!
